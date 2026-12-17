@@ -1,0 +1,5 @@
+title: Louis Yarbrough - Home Lab 
+description: Hands-on CompTIA A+ lab projects
+remote_theme: just-the-docs/just-the-docs
+plugins:
+  -jekyll-remote-theme
