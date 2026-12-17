@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Louis Yarbrough | Homelab</title>
+<meta name="description" content="Louis Yarbrough's homelab projects, starting with an Active Directory lab.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<div class="wrap">
+<h1>Louis Yarbrough</h1>
+<p>I'm looking for a system administration or IT support role in the Houston area. These are the projects I'm working on in my homelab.</p>
+<ul class="contact">
+<li>Email: <a href="mailto:louis-yarbrough@outlook.com">louis-yarbrough@outlook.com</a></li>
+<li><a href="https://www.linkedin.com/in/louis-yarbrough-8603bb325">LinkedIn</a></li>
+<li><a href="https://github.com/Skelingtonz24">GitHub</a></li>
+<!-- When resume.pdf is in this folder, remove the arrows around the next line:
+<li><a href="resume.pdf">Resume (PDF)</a></li>
+-->
+</ul>
+</div>
+</header>
+
+<main class="wrap">
+
+<!-- ========== PROJECT: copy from <article> to </article> to add another ========== -->
+<article>
+<h2>Active Directory lab</h2>
+<p class="status">In progress</p>
+<p>A small Windows domain with one domain controller and one client, running as virtual machines.</p>
+
+<h3>Environment</h3>
+<ul>
+<li>Virtual Machine Manager on Fedora Linux</li>
+<li>Windows Server 2025 (evaluation), the domain controller</li>
+<li>Windows 11 Enterprise (evaluation), the client</li>
+</ul>
+
+<h3>What I've done</h3>
+<ul>
+<li>Installed Windows Server and made it an Active Directory domain controller</li>
+<li>Created organizational units (OUs), users and groups</li>
+<li>Placed each user in an OU and a group</li>
+<li>Joined the Windows 11 client to the domain</li>
+<li>Created a file share</li>
+</ul>
+
+<h3>A problem I solved</h3>
+<p><b>Problem:</b> I couldn't move an organizational unit.</p>
+<p><b>Cause:</b> The OU was protected from accidental deletion, which also blocks moving it.</p>
+<p><b>Fix:</b> In the properties of each OU I wanted to move, I unchecked "Protect object from accidental deletion", moved it, then checked the box again to restore the protection.</p>
+
+<h3>Next</h3>
+<ul>
+<li>Create more shares and give users access to them</li>
+<li>Practice resetting passwords</li>
+<li>Practice changing users' groups and OUs</li>
+</ul>
+</article>
+<!-- ========== END OF PROJECT ========== -->
+
+</main>
+</body>
+</html>

@@ -1,0 +1,23 @@
+/* Colours: the first value is light mode, the second is dark mode. */
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#ffffff, #101a1c);
+  --ink: light-dark(#14201f, #e6eeed);
+  --line: light-dark(#cfd9d8, #2f4144);
+  --field: light-dark(#0b5f67, #0a444a);
+  --todo: light-dark(#ffe58a, #5c4a00);
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, sans-serif; overflow-wrap: break-word; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+header { background: var(--field); color: #fff; padding: 40px 0; }
+header a { color: #fff; }
+h1, h2, h3 { line-height: 1.2; margin: 0; }
+h1 { font-size: 40px; }
+p { margin: 10px 0 0; }
+ul { margin: 10px 0 0; padding-left: 22px; }
+.contact { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 24px; margin-top: 18px; }
+article { margin: 40px 0; padding-bottom: 40px; border-bottom: 1px solid var(--line); }
+h3 { margin-top: 28px; font-size: 19px; }
+.status { font-weight: 600; }
+mark { background: var(--todo); color: var(--ink); padding: 1px 5px; border-radius: 3px; }
