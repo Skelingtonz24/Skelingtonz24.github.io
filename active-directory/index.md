@@ -17,6 +17,7 @@ Build a small Windows domain to practice the Active Directory tasks used in help
 - Windows 11 Enterprise (evaluation), the client
 
 ![New virtual machine summary for Windows Server 2025 in Virtual Machine Manager](images/create-server-vm.png)
+
 *Creating the Windows Server 2025 VM in Virtual Machine Manager.*
 
 ## Steps
